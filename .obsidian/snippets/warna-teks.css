@@ -1,0 +1,21 @@
+/* Warna teks catatan. Matikan di Settings > Appearance > CSS snippets. */
+.theme-dark {
+  --w-teks: #d6deeb; --w-h1: #ff7a90; --w-h2: #ffb454; --w-h3: #7fd962;
+  --w-h4: #59c2ff; --w-tebal: #ffd866; --w-miring: #c3a6ff;
+}
+.theme-light {
+  --w-teks: #2b3a55; --w-h1: #c2185b; --w-h2: #b45309; --w-h3: #2e7d32;
+  --w-h4: #0369a1; --w-tebal: #9a3412; --w-miring: #6d28d9;
+}
+body {
+  --h1-color: var(--w-h1); --h2-color: var(--w-h2); --h3-color: var(--w-h3);
+  --h4-color: var(--w-h4); --h5-color: var(--w-h4); --h6-color: var(--w-h4);
+  --bold-color: var(--w-tebal); --italic-color: var(--w-miring);
+  --inline-title-color: var(--w-h1);
+}
+.markdown-rendered p,
+.markdown-source-view.mod-cm6 .cm-line { color: var(--w-teks); }
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-header-1 { color: var(--w-h1); }
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-header-2 { color: var(--w-h2); }
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-header-3 { color: var(--w-h3); }
+.markdown-source-view.mod-cm6 .cm-line:is(.HyperMD-header-4, .HyperMD-header-5, .HyperMD-header-6) { color: var(--w-h4); }

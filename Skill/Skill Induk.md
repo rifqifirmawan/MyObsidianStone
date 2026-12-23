@@ -6,6 +6,7 @@ tags: [skill, daftar]
 982 skill dan 436 peran spesialis,  dibagi 19 bidang. Kembali ke [[Beranda]].
 
 - Daftar 55 alat dari TikTok: [[Katalog 55 Alat Claude]]
+- Panduan skill di laptop: [[Skill Laptop]]
 
 | Bidang | Untuk | Jumlah |
 |---|---|---|

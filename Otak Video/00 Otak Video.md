@@ -5,6 +5,7 @@ tags: [otak-video]
 
 Pusat kerja edit video animasi.
 
+- [[Render dan Generate Video]]
 - [[Alur Produksi]]
 - [[Skill Video]]
 - [[Daftar Agent]]

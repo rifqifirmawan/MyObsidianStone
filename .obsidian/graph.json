@@ -69,6 +69,34 @@
         "a": 1,
         "rgb": 13214334
       }
+    },
+    {
+      "query": "path:\"Skill/Laptop\" OR file:\"Skill Laptop\"",
+      "color": {
+        "a": 1,
+        "rgb": 9166848
+      }
+    },
+    {
+      "query": "path:\"Agent/Tim Video\"",
+      "color": {
+        "a": 1,
+        "rgb": 16726832
+      }
+    },
+    {
+      "query": "path:\"Agent/\"",
+      "color": {
+        "a": 1,
+        "rgb": 6184166
+      }
+    },
+    {
+      "query": "path:\"Catatan Saya\" OR file:AGENTS",
+      "color": {
+        "a": 1,
+        "rgb": 10650718
+      }
     }
   ],
   "collapse-display": true,
@@ -81,6 +109,6 @@
   "repelStrength": 16,
   "linkStrength": 0.7,
   "linkDistance": 250,
-  "scale": 0.3500000481203859,
+  "scale": 0.4906940816855923,
   "close": true
 }
