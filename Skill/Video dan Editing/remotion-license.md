@@ -1,0 +1,19 @@
+---
+tipe: skill
+kelompok: "Video & Editing"
+ringkasan: "Find Remotion license information, FAQs, terms, and where to buy a license."
+tags: [skill]
+---
+> Skill **remotion-license**. Kembali ke [[Daftar Skill]].
+
+**Kapan dipakai:** Find Remotion license information, FAQs, terms, and where to buy a license.
+
+# Remotion License
+
+For questions about Remotion licensing, read the relevant resource:
+
+- [License](https://www.remotion.dev/docs/license.md)
+- [License FAQ](https://www.remotion.dev/docs/license/faq.md)
+- [Terms and Conditions](https://www.remotion.dev/docs/terms.md)
+
+See [License & Pricing](https://www.remotion.dev/docs/license/pricing) to buy a license.
