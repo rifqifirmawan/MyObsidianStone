@@ -8,11 +8,9 @@ tags: [otak-video]
 | CapCut | Ada datanya |
 | Node.js | Terpasang |
 | Obsidian, OpenCode, Hermes | Terpasang |
-| FFmpeg | Tidak ditemukan |
+| FFmpeg | Terpasang, versi 9.1 |
 | Blender | Tidak ditemukan |
 | yt-dlp, Whisper | Tidak ditemukan |
 | Folder program Adobe | Kosong atau tidak ada |
-
-Skill yang butuh FFmpeg (bedah iklan, motion graphic, perintah video) belum bisa jalan sebelum FFmpeg dipasang.
 
 Kembali ke [[00 Otak Video]].
